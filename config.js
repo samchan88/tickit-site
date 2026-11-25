@@ -1,0 +1,36 @@
+// Tickit Website Configuration
+// Update these values once you create your dedicated support Gmail, Google Group, and Feedback Form.
+window.TICKIT_CONFIG = {
+  appName: "Tickit",
+  packageId: "com.samchan88.tickit",
+  developerName: "Sam Chan",
+  // Replace with your dedicated public support Gmail (e.g., tickit.app.support@gmail.com)
+  supportEmail: "tickitclock.support@gmail.com",
+  // Replace with your Google Group URL once created (e.g., https://groups.google.com/g/tickit-testers)
+  googleGroupUrl: "https://groups.google.com/g/tickit-testers",
+  // Official Google Play Closed Testing opt-in URL for com.samchan88.tickit
+  playOptInUrl: "https://play.google.com/apps/testing/com.samchan88.tickit",
+  // Official Google Play Store listing URL (works once opted-in or publicly launched)
+  playStoreUrl: "https://play.google.com/store/apps/details?id=com.samchan88.tickit",
+  // Google Form URL for tester feedback
+  feedbackFormUrl: "https://forms.gle/6dzbNXbfPJuJaP7z6",
+  lastUpdated: "November 25, 2026"
+};
+
+document.addEventListener("DOMContentLoaded", function () {
+  var cfg = window.TICKIT_CONFIG;
+  document.querySelectorAll("[data-config]").forEach(function (el) {
+    var key = el.getAttribute("data-config");
+    if (!cfg[key]) return;
+    if (el.tagName === "A") {
+      if (key === "supportEmail") {
+        el.href = "mailto:" + cfg[key];
+        el.textContent = cfg[key];
+      } else {
+        el.href = cfg[key];
+      }
+    } else {
+      el.textContent = cfg[key];
+    }
+  });
+});
