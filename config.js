@@ -12,9 +12,11 @@ window.TICKIT_CONFIG = {
   playOptInUrl: "https://play.google.com/apps/testing/com.samchan88.tickit",
   // Official Google Play Store listing URL (works once opted-in or publicly launched)
   playStoreUrl: "https://play.google.com/store/apps/details?id=com.samchan88.tickit",
+  // Windows PC installer / release download URL (update when public release is published)
+  windowsDownloadUrl: "https://github.com/samchan88/tickit-site/releases",
   // Google Form URL for tester feedback
   feedbackFormUrl: "https://forms.gle/6dzbNXbfPJuJaP7z6",
-  lastUpdated: "November 25, 2026"
+  lastUpdated: "December 5, 2026"
 };
 
 document.addEventListener("DOMContentLoaded", function () {
