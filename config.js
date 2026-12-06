@@ -16,7 +16,7 @@ window.TICKIT_CONFIG = {
   windowsDownloadUrl: "https://github.com/samchan88/tickit-site/releases",
   // Google Form URL for tester feedback
   feedbackFormUrl: "https://forms.gle/6dzbNXbfPJuJaP7z6",
-  lastUpdated: "December 5, 2026"
+  lastUpdated: "December 6, 2026"
 };
 
 document.addEventListener("DOMContentLoaded", function () {
