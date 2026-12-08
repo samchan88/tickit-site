@@ -1,7 +1,7 @@
 // Tickit Website Configuration
 // Update these values once you create your dedicated support Gmail, Google Group, and Feedback Form.
 window.TICKIT_CONFIG = {
-  appName: "Tickit",
+  appName: "Chimit",
   packageId: "com.samchan88.tickit",
   developerName: "Sam Chan",
   // Replace with your dedicated public support Gmail (e.g., tickit.app.support@gmail.com)
@@ -16,7 +16,7 @@ window.TICKIT_CONFIG = {
   windowsDownloadUrl: "https://github.com/samchan88/tickit-site/releases",
   // Google Form URL for tester feedback
   feedbackFormUrl: "https://forms.gle/6dzbNXbfPJuJaP7z6",
-  lastUpdated: "December 6, 2026"
+  lastUpdated: "December 8, 2026"
 };
 
 document.addEventListener("DOMContentLoaded", function () {
