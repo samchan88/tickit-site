@@ -439,7 +439,32 @@ footer.site-footer {
   color: var(--muted);
 }
 
+.promo-video-shell {
+  max-width: 860px;
+  margin: 0 auto;
+  background: #0d172a;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: 0 20px 48px rgba(10, 26, 70, 0.16);
+}
+
+.promo-video-player {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #0d172a;
+}
+
+.promo-video-caption {
+  margin: 12px 0 0;
+  font-size: 0.88rem;
+  color: var(--muted);
+  text-align: center;
+}
+
 #closed-testing,
+#promo-video,
 #whats-new-v2,
 #how-people-use,
 #windows-pc {
