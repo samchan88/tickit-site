@@ -34,7 +34,7 @@
         <strong>App Name:</strong> Chimit<br />
         <strong>Package ID:</strong> <code>com.samchan88.tickit</code><br />
         <strong>Developer:</strong> <span data-config="developerName">Sam Chan</span><br />
-        <strong>Last Updated:</strong> <span data-config="lastUpdated">November 25, 2026</span>
+        <strong>Last Updated:</strong> <span data-config="lastUpdated">December 22, 2026</span>
       </p>
 
       <h2>1. Summary</h2>
@@ -47,7 +47,7 @@
       <h2>2. Data Stored Locally on Your Device</h2>
       <p>All app settings and records remain exclusively on your device's local storage and never leave your device:</p>
       <ul>
-        <li><strong>App Preferences:</strong> Clock format, chime and voice settings, daily alarms, quiet schedules, battery alert thresholds, and timer presets are stored locally using standard OS preferences (<code>SharedPreferences</code>).</li>
+        <li><strong>App Preferences:</strong> Clock format, chime and voice settings, optional Personal Name / Nickname (used strictly for local spoken greetings), daily alarms, personal and group reminders, pending snoozes, quiet schedules, battery alert thresholds, Bedtime Sleep Sounds preferences, and timer presets are stored locally using standard OS preferences (<code>SharedPreferences</code>).</li>
         <li><strong>Wellness Notice Acceptance Receipt:</strong> When you accept Chimit's first-launch Wellness &amp; Timer Safety Notice, a local timestamped receipt is saved on your device so you can view or copy it anytime from <strong>More &rarr; Advanced &amp; Device Settings</strong>.</li>
       </ul>
       <p>Uninstalling Chimit or clearing app storage permanently deletes all locally stored data.</p>
@@ -57,10 +57,12 @@
       <ul>
         <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Displays hourly chime notifications, daily alarms, battery reminders, and the ongoing background status notification.</li>
         <li><strong>Exact Alarms (<code>USE_EXACT_ALARM</code> / <code>SCHEDULE_EXACT_ALARM</code>):</strong> Ensures top-of-the-hour speaking chimes and daily alarms ring on time even when your device is in Doze mode.</li>
+        <li><strong>Vibration (<code>VIBRATE</code>):</strong> Supports Vibrate-Only alarms and reminders, as well as optional Vibrate in Quiet Mode.</li>
         <li><strong>Foreground Service (<code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Keeps hourly speaking announcements and optional battery protection reminders reliable when the app window is closed. A clear, persistent notification is shown whenever active.</li>
-        <li><strong>Boot Completed (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Automatically reschedules your active hourly clock and daily alarms after a device restart.</li>
+        <li><strong>Alarm Playback Foreground Service (<code>FOREGROUND_SERVICE_SYSTEM_EXEMPTED</code>):</strong> Runs strictly while a user-scheduled alarm or urgent countdown is actively ringing, showing an ongoing notification with Snooze and Dismiss controls, and stops immediately once dismissed, snoozed, or auto-silenced.</li>
+        <li><strong>Boot Completed (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Automatically reschedules your active hourly clock, daily alarms, and pending snoozes after a device restart.</li>
         <li><strong>Wake Lock (<code>WAKE_LOCK</code>):</strong> Keeps the screen awake when you enable Desk-Clock Stand Mode or the OLED Standing Clock, and briefly wakes audio playback for scheduled alarms.</li>
-        <li><strong>Internet (<code>INTERNET</code>):</strong> Not used for tracking or telemetry. Reserved strictly for optional user-initiated downloads (such as importing custom Rive animation files if enabled in future versions).</li>
+        <li><strong>Internet (<code>INTERNET</code>):</strong> Not used for tracking or telemetry. Used strictly for optional World Clock weather lookups (city coordinates only via Open-Meteo, with no personal data or device identifiers) and optional user-initiated downloads (such as importing custom Rive animation files).</li>
       </ul>
 
       <h2>4. Third-Party Services &amp; Text-to-Speech</h2>
