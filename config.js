@@ -16,11 +16,19 @@ window.TICKIT_CONFIG = {
   windowsDownloadUrl: "https://github.com/samchan88/tickit-site/releases/latest",
   // Google Form URL for tester feedback
   feedbackFormUrl: "https://forms.gle/6dzbNXbfPJuJaP7z6",
-  lastUpdated: "December 30, 2026"
+  lastUpdated: "December 31, 2026"
 };
 
 document.addEventListener("DOMContentLoaded", function () {
   var cfg = window.TICKIT_CONFIG;
+  // Auto-hide the seasonal Happy New Year 2027 banner after Jan 7, 2027 (local time).
+  var nyBanner = document.getElementById("ny2027-banner");
+  if (nyBanner) {
+    var nyCutoff = new Date(2027, 0, 7, 23, 59, 59);
+    if (new Date() > nyCutoff) {
+      nyBanner.style.display = "none";
+    }
+  }
   document.querySelectorAll("[data-config]").forEach(function (el) {
     var key = el.getAttribute("data-config");
     if (!cfg[key]) return;
