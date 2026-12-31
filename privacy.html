@@ -62,12 +62,14 @@
         <li><strong>Alarm Playback Foreground Service (<code>FOREGROUND_SERVICE_SYSTEM_EXEMPTED</code>):</strong> Runs strictly while a user-scheduled alarm or urgent countdown is actively ringing, showing an ongoing notification with Snooze and Dismiss controls, and stops immediately once dismissed, snoozed, or auto-silenced.</li>
         <li><strong>Boot Completed (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> Automatically reschedules your active hourly clock, daily alarms, and pending snoozes after a device restart.</li>
         <li><strong>Wake Lock (<code>WAKE_LOCK</code>):</strong> Keeps the screen awake when you enable Desk-Clock Stand Mode or the OLED Standing Clock, and briefly wakes audio playback for scheduled alarms.</li>
-        <li><strong>Internet (<code>INTERNET</code>):</strong> Not used for tracking or telemetry. Used strictly for optional World Clock weather lookups (city coordinates only via Open-Meteo, with no personal data or device identifiers) and optional user-initiated downloads (such as importing custom Rive animation files).</li>
+        <li><strong>Full-Screen Intent (<code>USE_FULL_SCREEN_INTENT</code>):</strong> Displays Chimit's lock-screen alarm Snooze &amp; Dismiss screen strictly when a user-scheduled Daily Alarm rings.</li>
+        <li><strong>Internet (<code>INTERNET</code>):</strong> Not used for ads or analytics. Used strictly for optional World Clock city search and weather lookups via <strong>Open-Meteo</strong> (sending the searched city query or city coordinates; standard network metadata such as IP address may be processed by Open-Meteo under its own terms/privacy policy, with no Chimit account or device identifiers attached) and optional user-initiated downloads (such as importing custom Rive animation files or <code>.ics</code> calendar feeds).</li>
       </ul>
 
       <h2>4. Third-Party Services &amp; Text-to-Speech</h2>
       <p>
         Chimit uses your device's built-in Text-to-Speech (TTS) engine and bundled local audio files for spoken time announcements.
+        Optional World Clock city search and weather forecasts connect directly to <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>; Chimit sends no account or personal profile data, though Open-Meteo may retain standard HTTP request metadata (such as IP address and requested city coordinates).
         Chimit does not integrate any third-party advertising networks, social login SDKs, or analytics SDKs.
       </p>
 
